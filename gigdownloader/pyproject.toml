@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gigdownloader"
+version = "2.0.0"
+description = "GigDownloader - YouTube, Facebook, Instagram, X, TikTok and Threads video downloader"
+requires-python = ">=3.10"
+dependencies = ["yt-dlp", "yt-dlp-threads"]
+
+[project.scripts]
+gigdownloader = "gigdownloader.cli:main"
+gig = "gigdownloader.cli:main"
+
+[tool.setuptools]
+packages = ["gigdownloader"]
